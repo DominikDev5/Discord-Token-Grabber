@@ -2,7 +2,7 @@
 
 Discord Token Grabber built in Python.
 
-Discord Token Grabber Results:
-![Image](image.png)
 
+![Image](image.png)
+Discord Token Grabber Results:
 # ⚠️ Only for educational purposes only
